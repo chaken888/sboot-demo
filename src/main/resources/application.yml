@@ -1,0 +1,17 @@
+server:
+  port: 8083
+spring:
+  application:
+    name: sboot-demo
+
+logging:
+  level:
+    com.hazelcast: debug
+
+elasticsearch:
+  #IP
+  host: ${ELASTICSEARCH_HOST:172.22.3.169}
+  #端口
+  port: ${ELASTICSEARCH_PORT:29200}
+  #协议
+  scheme: ${ELASTICSEARCH_SCHEMA:http}
